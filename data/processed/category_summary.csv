@@ -1,0 +1,24 @@
+category,app_count,median_count
+Book,12,22368.5
+Business,91,2175.0
+Education,546,1511.0
+Entertainment,212,10411.0
+Finance,859,3169.0
+Food & Drink,31,11168.0
+Games,1148,1835.0
+Graphics & Design,26,1298.0
+Health & Fitness,987,718.0
+Lifestyle,247,4221.0
+Magazines & Newspapers,12,396.0
+Medical,25,270.0
+Music,40,76367.5
+Navigation,43,3446.0
+News,70,4603.0
+Photo & Video,108,9716.5
+Productivity,503,2912.0
+Reference,31,1934.0
+Shopping,688,5532.5
+Social Networking,111,6451.0
+Sports,20,2557.5
+Travel,702,1287.0
+Utilities,75,2526.0
